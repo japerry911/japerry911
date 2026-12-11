@@ -9,7 +9,7 @@ Love working in:
  <li>Dash0</li>
  <li>GitHub Actions</li>
  <li>GoLang</li>
- <li>Terraform</li>
+ <li>Pulumi</li>
  <li>Python</li>
  <li>So! Much! More!</li>
 </ul>
